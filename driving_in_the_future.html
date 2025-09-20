@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Driving: The Era of Intelligent Mobility</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #1a4269;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background-color: #0d1117;
+        }
+
+        .neon-glow {
+            text-shadow: 0 0 5px #38bdf8, 0 0 10px #38bdf8, 0 0 20px #38bdf8, 0 0 40px #0ea5e9, 0 0 80px #0ea5e9;
+        }
+        
+        .page-content {
+            transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+            opacity: 0;
+            transform: translateY(20px);
+            display: none;
+        }
+        .page-content.active {
+            opacity: 1;
+            transform: translateY(0);
+            display: block;
+        }
+
+        .animated-grid-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: linear-gradient(to right, #1a4269 1px, transparent 1px), linear-gradient(to bottom, #1a4269 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: pulse-grid 10s infinite linear;
+            opacity: 0.1;
+        }
+        @keyframes pulse-grid {
+            0%, 100% { background-position: 0 0; }
+            50% { background-position: -50px -50px; }
+        }
+
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 150%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.5) 0%, rgba(56, 189, 248, 0) 70%);
+            transform: translate(-50%, -50%) scale(0);
+            transition: transform 0.5s ease-in-out;
+            z-index: -1;
+        }
+        .nav-link:hover::before {
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .floating-object {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="animated-grid-bg"></div>
+
+    <div class="flex h-screen overflow-hidden">
+    
+        <nav class="w-64 bg-slate-900 bg-opacity-80 backdrop-blur-sm p-6 flex flex-col items-start space-y-4 shadow-xl">
+            <h1 class="text-3xl font-bold neon-glow mb-8 text-sky-400">Future Mobility</h1>
+            <a href="#vision" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Vision for Future Driving</span>
+            </a>
+            <a href="#ai" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Intelligent AI Co-pilot</span>
+            </a>
+            <a href="#autonomous" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Fully Autonomous Driving</span>
+            </a>
+            <a href="#energy" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Green Energy & Charging</span>
+            </a>
+            <a href="#connectivity" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">The Connected Vehicle</span>
+            </a>
+            <a href="#ar" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Holographic AR Display</span>
+            </a>
+            <a href="#cockpit" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Immersive Cockpit Experience</span>
+            </a>
+            <a href="#urban" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Future Urban Ecosystem</span>
+            </a>
+            <a href="#contact" class="nav-link w-full text-left py-3 px-4 rounded-lg text-slate-300 hover:text-white transition-colors duration-300 relative overflow-hidden">
+                <span class="absolute w-full h-full inset-0 bg-sky-500 opacity-0 transition-opacity duration-300 rounded-lg"></span>
+                <span class="relative">Contact Us</span>
+            </a>
+        </nav>
+
+        <main class="flex-1 p-8 overflow-y-auto">
+
+            <section id="vision" class="page-content active">
+                <div class="flex flex-col items-center justify-center min-h-[calc(100vh-64px)]">
+                    <h2 class="text-6xl font-extrabold neon-glow text-center mb-4 text-sky-400">The Future of Driving</h2>
+                    <p class="text-2xl text-slate-400 text-center max-w-4xl">
+                        Say goodbye to traffic jams and accidents, and hello to a new era of driving powered by intelligent, connected, and sustainable technology.
+                    </p>
+                    <svg class="w-64 h-64 mt-16 floating-object" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 5L95 50L50 95L5 50L50 5Z" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+                        <circle cx="50" cy="50" r="25" stroke="#0ea5e9" stroke-width="2" fill="none" class="animate-pulse"/>
+                        <circle cx="50" cy="50" r="10" fill="#38bdf8" class="animate-ping" />
+                    </svg>
+                </div>
+            </section>
+        
+            <section id="ai" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">1. Intelligent AI Co-pilot</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6 text-lg">
+                        <p class="text-slate-300">
+                            Future vehicles will be more than just transportation; they'll be your personal intelligent assistant. The AI co-pilot learns your driving habits, mood, and destination preferences to provide a personalized experience.
+                        </p>
+                       <ul class="list-disc list-inside space-y-3">
+                            <li><span class="font-bold text-sky-300">Personalized Interaction:</span> Voice, gestures, and even eye-tracking for seamless, natural communication.</li>
+                            <li><span class="font-bold text-sky-300">Emotional Awareness:</span> The cabin adjusts lighting, music, and temperature based on your mood to create the perfect atmosphere.</li>
+                            <li><span class="font-bold text-sky-300">Task Automation:</span> Automatically schedule meetings, book dinner reservations, and manage your calendar, so you can focus on the journey.</li>
+                        </ul>
+                    </div> 
+                    <div class="w-full h-96 bg-gray-800 rounded-xl shadow-2xl p-6 flex flex-col items-center justify-center">
+                        <div class="w-32 h-32 bg-gray-700 rounded-full flex items-center justify-center animate-pulse">
+                            <span class="text-4xl text-sky-400">A I</span>
+                        </div>
+                        <p class="mt-4 text-xl text-slate-400 text-center">"Hello, how are you feeling today? I have planned the optimal route for you."</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="autonomous" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">2. Fully Autonomous Driving</h2>
+                <div class="space-y-6 text-lg">
+                    <p class="text-slate-300">
+                        Level 5 autonomous driving will completely transform how we travel. Vehicles will be able to perform all driving tasks independently, with no human intervention required, offering unprecedented safety and efficiency.
+                    </p>
+                    <div class="flex flex-col md:flex-row items-center justify-around space-y-8 md:space-y-0 md:space-x-8">
+                        <div class="text-center p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-sky-600 hover:scale-105 transition-transform duration-300 w-full md:w-1/3">
+                            <img src="zero_accidents.jpg" alt="Zero Accidents" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-sky-300 mb-2">Zero Accidents</h3>
+                            <p class="text-slate-400">Eliminating 99% of human error through sensor fusion and big data analytics.</p>
+                        </div>
+                        <div class="text-center p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-sky-600 hover:scale-105 transition-transform duration-300 w-full md:w-1/3">
+                            <img src="maximum_efficiency.jpg" alt="Maximum Efficiency" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-sky-300 mb-2">Maximum Efficiency</h3>
+                            <p class="text-slate-400">Vehicle platooning and smart routing to reduce traffic congestion.</p>
+                        </div>
+                        <div class="text-center p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-sky-600 hover:scale-105 transition-transform duration-300 w-full md:w-1/3">
+                            <img src="hands_free.jpg" alt="Hands-Free Freedom" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-sky-300 mb-2">Hands-Free Freedom</h3>
+                            <p class="text-slate-400">Use travel time for work, entertainment, or relaxation, completely changing the commute.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="energy" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">3. Green Energy & Charging</h2>
+                <div class="space-y-6 text-lg">
+                    <p class="text-slate-300">
+                        In the future, electric vehicles will be the standard, with more convenient and eco-friendly energy solutions.
+                    </p>
+                    <div class="flex flex-col md:flex-row items-center justify-around space-y-8 md:space-y-0 md:space-x-8">
+                        <div class="w-full md:w-1/2 p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-lime-500">
+                            <img src="wireless_charging.jpg" alt="Wireless Charging" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-lime-400 mb-2">Wireless Charging</h3>
+                            <p class="text-slate-400">No cables needed—vehicles can charge automatically at parking spots or traffic lights.</p>
+                        </div>
+                        <div class="w-full md:w-1/2 p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-lime-500">
+                            <img src="smart_grid.jpg" alt="Smart Grid Integration" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-lime-400 mb-2">Smart Grid Integration</h3>
+                            <p class="text-slate-400">Vehicles become mobile energy storage units, supplying power to the grid during peak demand.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="connectivity" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">4. The Connected Vehicle</h2>
+                <div class="space-y-6 text-lg">
+                    <p class="text-slate-300">
+                        Through V2X (Vehicle-to-Everything) technology, vehicles will communicate in real-time with pedestrians, infrastructure, and other vehicles.
+                    </p>
+                    <ul class="list-disc list-inside space-y-3">
+                        <li>
+                            <img src="v2v.jpg" alt="V2V" class="h-80 w-auto mb-2">
+                            <span class="font-bold text-sky-300">V2V (Vehicle-to-Vehicle):</span> Share speed, location, and intent to prevent collisions.
+                        </li>
+                        <li>
+                            <img src="v2i.jpg" alt="V2I" class="h-80 w-auto mb-2">
+                            <span class="font-bold text-sky-300">V2I (Vehicle-to-Infrastructure):</span> Communicate with traffic lights and road signs to optimize traffic flow.
+                        </li>
+                        <li>
+                            <img src="v2p.jpg" alt="V2P" class="h-80 w-auto mb-2">
+                            <span class="font-bold text-sky-300">V2P (Vehicle-to-Pedestrian):</span> Alert vehicles to pedestrians or cyclists in blind spots.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="ar" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">5. Holographic AR Display</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="w-full h-96 bg-gray-800 rounded-xl shadow-2xl p-6 relative overflow-hidden flex items-center justify-center">
+                        <div class="w-full h-full border-4 border-sky-500 rounded-full animate-spin-slow"></div>
+                        <div class="absolute inset-0 flex items-center justify-center text-4xl font-bold neon-glow">AR</div>
+                    </div>
+                    <div class="space-y-6 text-lg">
+                        <p class="text-slate-300">
+                            The car's windshield will become a massive, transparent display. Critical information will be projected as holograms onto the real world, providing more intuitive navigation and safety alerts.
+                        </p>
+                        <ul class="list-disc list-inside space-y-3">
+                            <li><span class="font-bold text-sky-300">Enhanced Navigation:</span> Navigation arrows are projected directly onto the road.</li>
+                            <li><span class="font-bold text-sky-300">Safety Alerts:</span> Highlighting potential hazards like obstacles or pedestrians at their source.</li>
+                            <img src="ar_display.jpg" alt="Holographic AR Display" class="h-80 w-auto mb-2">
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cockpit" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">6. Immersive Cockpit Experience</h2>
+                <div class="space-y-6 text-lg">
+                    <p class="text-slate-300">
+                        When a vehicle is in autonomous mode, the cockpit transforms into a multi-functional mobile space, catering to your needs for work, entertainment, or relaxation.
+                    </p>
+                    <div class="flex flex-col md:flex-row items-center justify-around space-y-8 md:space-y-0 md:space-x-8">
+                        <div class="text-center p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-indigo-600 hover:scale-105 transition-transform duration-300 w-full md:w-1/3">
+                            <img src="mobile_office.jpg" alt="Mobile Office" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-indigo-400 mb-2">Mobile Office</h3>
+                            <p class="text-slate-400">Folding desks and holographic keyboards allow you to work efficiently during your commute.</p>
+                        </div>
+                        <div class="text-center p-6 bg-slate-800 rounded-xl shadow-lg border-2 border-indigo-600 hover:scale-105 transition-transform duration-300 w-full md:w-1/3">
+                            <img src="mobile_cinema.jpg" alt="Mobile Cinema" class="h-80 w-auto mb-2">
+                            <h3 class="text-2xl font-bold text-indigo-400 mb-2">Mobile Cinema</h3>
+                            <p class="text-slate-400">The panoramic sunroof becomes a giant screen, paired with surround sound for an immersive cinematic experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="urban" class="page-content">
+                <h2 class="text-5xl font-bold neon-glow text-sky-400 mb-8">7. Future Urban Ecosystem</h2>
+                <div class="space-y-6 text-lg">
+                    <p class="text-slate-300">
+                        Future driving technology is not just about vehicles; it will reshape our cities. Smart vehicles, shared mobility, and efficient transit networks will work together to create a greener, more livable urban environment.
+                    </p>
+                    <ul class="list-disc list-inside space-y-3">
+                        <li>
+                            <img src="shared_mobility.jpg" alt="Shared Mobility" class="h-80 w-auto mb-2">
+                            <span class="font-bold text-sky-300">Shared Mobility:</span> Autonomous vehicles provide on-demand services, reducing private car ownership.
+                        </li>
+                        <li>
+                            <img src="urban_space.jpg" alt="Urban Space Reimagined" class="h-80 w-auto mb-2">
+                            <span class="font-bold text-sky-300">Urban Space Reimagined:</span> Less space is needed for parking and roads, freeing up city areas for green spaces and recreation.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="contact" class="page-content">
+                <div class="flex flex-col items-center justify-center min-h-[calc(100vh-64px)]">
+                    <h2 class="text-5xl font-bold neon-glow text-center mb-6 text-sky-400">Contact Us</h2>
+                    <p class="text-xl text-slate-400 text-center max-w-3xl mb-12">
+                        This website represents our vision for the future of driving. We believe that through technological innovation, we can build a safer, more efficient, and better future for mobility. Thank you for your review. We look forward to your feedback.
+                    </p>
+                    <div class="text-center">
+                        <button class="bg-sky-600 hover:bg-sky-500 text-white font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-sky-500/50">
+                            Contact Us Now
+                        </button>
+                        
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="contactFormModal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center hidden z-50">
+        <div class="bg-slate-900 p-8 rounded-xl shadow-2xl w-full max-w-lg relative">
+    <button id="closeFormBtn" class="absolute top-3 right-3 text-slate-400 hover:text-white text-2xl">&times;</button>
+    
+    <h3 class="text-3xl font-bold text-sky-400 mb-6 text-center">Contact Us</h3>
+    
+    <form class="space-y-4">
+      <div>
+        <label class="block text-slate-300 mb-1">Name</label>
+        <input type="text" class="w-full p-3 rounded-lg bg-slate-800 text-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500" required>
+      </div>
+      <div>
+        <label class="block text-slate-300 mb-1">Email</label>
+        <input type="email" class="w-full p-3 rounded-lg bg-slate-800 text-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500" required>
+      </div>
+      <div>
+        <label class="block text-slate-300 mb-1">Phone Nomber</label>
+        <input type="tel" class="w-full p-3 rounded-lg bg-slate-800 text-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500">
+      </div>
+      <div>
+        <label class="block text-slate-300 mb-1">Your Question / Feedback / Suggestion</label>
+        <textarea rows="4" class="w-full p-3 rounded-lg bg-slate-800 text-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500" required></textarea>
+      </div>
+      <div class="text-center">
+        <button type="submit" class="bg-sky-600 hover:bg-sky-500 text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:shadow-sky-500/40 transition-all">
+          Submit
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  const contactBtn = document.querySelector('button'); 
+  const contactFormModal = document.getElementById('contactFormModal');
+  const closeFormBtn = document.getElementById('closeFormBtn');
+
+  contactBtn.addEventListener('click', () => {
+    contactFormModal.classList.remove('hidden');
+  });
+
+  closeFormBtn.addEventListener('click', () => {
+    contactFormModal.classList.add('hidden');
+  });
+
+  contactFormModal.addEventListener('click', (e) => {
+    if (e.target === contactFormModal) {
+      contactFormModal.classList.add('hidden');
+    }
+  });
+</script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('.page-content');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = e.target.closest('a').getAttribute('href').substring(1);
+                    
+                    sections.forEach(section => {
+                        section.classList.remove('active');
+                    });
+            
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) {
+                        setTimeout(() => {
+                            targetSection.classList.add('active');
+                        }, 100); 
+                    }
+                });
+            });
+
+            document.getElementById('vision').classList.add('active');
+        });
+    </script>
+</body>
+</html>
